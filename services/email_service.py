@@ -1,4 +1,3 @@
-
 import os
 import base64
 import traceback
@@ -6,7 +5,7 @@ from typing import Optional, List
 
 import requests
 
-from app.utils.tls import TLSAdapter
+from utils.tls import TLSAdapter
 
 
 def send_email(
