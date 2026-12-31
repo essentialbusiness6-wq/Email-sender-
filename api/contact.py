@@ -1,11 +1,10 @@
-
 import os
 import html
 
 from fastapi import APIRouter, HTTPException, status
 
-from app.schemas.contact import ContactRequest, ContactResponse
-from app.services.email_service import send_email
+from schemas.contact import ContactRequest, ContactResponse
+from services.email_service import send_email
 
 
 router = APIRouter(
